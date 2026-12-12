@@ -25,13 +25,13 @@ TURNEU = True
 
 # ---------- Tabs ------------------------------------------------------------
 tab_reguli, tab_submit, tab_tour, tab_qr, tab_admin = st.tabs(
-    ["Prisoner's Dilema", "Propune strategie", "Turneu", "QR Code", "🗑️ Strategii"]
+    ["Prisoner's Dilemma", "Propune strategie", "Turneu", "QR Code", "🗑️ Strategii"]
 )
 
 
 # ------------------------------------------------------------------ #
 with tab_reguli:
-    st.header("Prisoner's Dilema")
+    st.header("Prisoner's Dilemma")
     st.markdown("Dilema prizonierului este un concept clasic din teoria jocurilor care ilustrează cum doi indivizi raționali pot alege să nu coopereze, chiar dacă colaborarea le-ar aduce un rezultat mai bun. Situația implică doi suspecți arestați separat, care pot alege să mărturisească sau să tacă. Dacă amândoi tac, primesc pedepse ușoare. Dacă unul mărturisește iar celălalt tace, cel care mărturisește scapă, iar celălalt primește o pedeapsă grea. Dacă amândoi mărturisesc, ambii primesc pedepse moderate. Paradoxul evidențiază tensiunea dintre interesul individual și binele comun.")
 
     st.subheader("Reguli")
