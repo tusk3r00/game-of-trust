@@ -20,8 +20,8 @@ import openai
 import google.generativeai as genai
 
 # ---- inițializăm clientul OpenAI (API key trebuie să fie în variabila de mediu) ----
-client = openai.OpenAI(api_key=os.getenv("OPENAI_API_KEY")) if _openai_key else None
-if _gemini_key:
+client = openai.OpenAI(api_key=os.getenv("OPENAI_API_KEY")) if os.getenv("OPENAI_API_KEY") else None
+if os.getenv("GEMINI_API_KEY"):
     genai.configure(api_key=os.getenv("GEMINI_API_KEY"))
 
 # directorul în care salvăm strategiile generate
